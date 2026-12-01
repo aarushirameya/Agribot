@@ -1,0 +1,466 @@
+{
+  "Rice": {
+    "Hindi": "चावल",
+    "Season": "Kharif",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Wheat": {
+    "Hindi": "गेहूं",
+    "Season": "Rabi",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Maize": {
+    "Hindi": "मक्का",
+    "Season": "Kharif/Rabi",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Cotton": {
+    "Hindi": "कपास",
+    "Season": "Kharif",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Sugarcane": {
+    "Hindi": "गन्ना",
+    "Season": "Kharif",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Groundnut": {
+    "Hindi": "मूंगफली",
+    "Season": "Kharif",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Soybean": {
+    "Hindi": "सोयाबीन",
+    "Season": "Kharif",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Chickpea": {
+    "Hindi": "चना",
+    "Season": "Rabi",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Bajra": {
+    "Hindi": "Bajra",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Jowar": {
+    "Hindi": "Jowar",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Onion": {
+    "Hindi": "Onion",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Tomato": {
+    "Hindi": "Tomato",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Potato": {
+    "Hindi": "Potato",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Barley": {
+    "Hindi": "Barley",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Tur": {
+    "Hindi": "Tur",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Peas": {
+    "Hindi": "Peas",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Mustard": {
+    "Hindi": "Mustard",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Sunflower": {
+    "Hindi": "Sunflower",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Sesame": {
+    "Hindi": "Sesame",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Sweetpotato": {
+    "Hindi": "Sweetpotato",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Greengram": {
+    "Hindi": "Greengram",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Blackgram": {
+    "Hindi": "Blackgram",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Tobacco": {
+    "Hindi": "Tobacco",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Rubber": {
+    "Hindi": "Rubber",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Coffee": {
+    "Hindi": "Coffee",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Tea": {
+    "Hindi": "Tea",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Apple": {
+    "Hindi": "Apple",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Mango": {
+    "Hindi": "Mango",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Banana": {
+    "Hindi": "Banana",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Papaya": {
+    "Hindi": "Papaya",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Pineapple": {
+    "Hindi": "Pineapple",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Coconut": {
+    "Hindi": "Coconut",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Areca": {
+    "Hindi": "Areca",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Cashew": {
+    "Hindi": "Cashew",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Grapes": {
+    "Hindi": "Grapes",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Sugarbeet": {
+    "Hindi": "Sugarbeet",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Oats": {
+    "Hindi": "Oats",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Pearlmillet": {
+    "Hindi": "Pearlmillet",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Carrot": {
+    "Hindi": "Carrot",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Cabbage": {
+    "Hindi": "Cabbage",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Broccoli": {
+    "Hindi": "Broccoli",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Cauliflower": {
+    "Hindi": "Cauliflower",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Pumpkin": {
+    "Hindi": "Pumpkin",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Watermelon": {
+    "Hindi": "Watermelon",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Muskmelon": {
+    "Hindi": "Muskmelon",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Okra": {
+    "Hindi": "Okra",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Brinjal": {
+    "Hindi": "Brinjal",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Coriander": {
+    "Hindi": "Coriander",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Fenugreek": {
+    "Hindi": "Fenugreek",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Mint": {
+    "Hindi": "Mint",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Basil": {
+    "Hindi": "Basil",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Chili": {
+    "Hindi": "Chili",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Ginger": {
+    "Hindi": "Ginger",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Garlic": {
+    "Hindi": "Garlic",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Turmeric": {
+    "Hindi": "Turmeric",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Bayleaf": {
+    "Hindi": "Bayleaf",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Clove": {
+    "Hindi": "Clove",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  },
+  "Cardamom": {
+    "Hindi": "Cardamom",
+    "Season": "Varied",
+    "Duration": "Varies",
+    "Yield": "Varies",
+    "Market Price": "Varies",
+    "Water": "Varies"
+  }
+}
